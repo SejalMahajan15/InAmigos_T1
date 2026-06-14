@@ -1,0 +1,132 @@
+{
+  "ngo": {
+    "name": "InAmigos Foundation",
+    "tagline": "Empowering Lives, Transforming Futures",
+    "founded": "September 23, 2020",
+    "founder": "Mr. Govind Shukla",
+    "founderTitle": "Founder & CEO",
+    "type": "Section 8 Non-Profit Organization",
+    "headquarters": "Bilaspur, Chhattisgarh, India",
+    "email": "support@inamigosfoundation.org.in",
+    "altEmail": "inamigosfoundation@gmail.com",
+    "phone": "+91 626 730 9902",
+    "address": "Ward No. 5, Gram Post, Sipat Ujwal Nagar, Bilaspur, Chhattisgarh, Pin-Code: 495555",
+    "registrations": [
+      { "name": "Section 8 Company", "desc": "Licensed by the Central Government of India" },
+      { "name": "80G & 12A Certified", "desc": "Tax-exempt benefits for donors" },
+      { "name": "CSR-1 Registered", "desc": "Corporate Social Responsibility initiatives" },
+      { "name": "NITI Aayog Registered", "desc": "Aligned with national development goals" },
+      { "name": "IAF ISO 9001:2015", "desc": "Committed to high-quality standards" }
+    ],
+    "about": "InAmigos Foundation was founded on September 23, 2020, by Mr. Govind Shukla. It is a Section 8 registered non-profit organization, licensed by the Central Government, with its base in Chhattisgarh. We hold 80G & 12A certifications, ensuring transparency, accountability and tax-exempt benefits for donors. Our foundation is also CSR-1 registered, allowing us to collaborate with corporate partners for impactful Corporate Social Responsibility (CSR) initiatives. Additionally, we are NITI Aayog registered, aligning our work with national development goals and hold the prestigious IAF ISO 9001:2015 certification.",
+    "mission": "To empower underprivileged communities by providing access to education, food, healthcare, and livelihood opportunities while promoting environmental sustainability and animal welfare across India.",
+    "vision": "A compassionate and inclusive India where every individual has equal access to basic necessities, opportunities for growth, and the dignity they deserve — regardless of background, gender, or circumstance."
+  },
+  "stats": [
+    { "label": "Volunteers", "value": 200, "icon": "🤝", "suffix": "+" },
+    { "label": "States Covered", "value": 28, "icon": "🗺️", "suffix": "" },
+    { "label": "Active Projects", "value": 6, "icon": "📋", "suffix": "" },
+    { "label": "Beneficiaries", "value": 50000, "icon": "❤️", "suffix": "+" }
+  ],
+  "projects": [
+    {
+      "id": "seva",
+      "name": "Project Seva",
+      "emoji": "🍱",
+      "color": "#E8533F",
+      "tagline": "Serving Humanity with Compassion",
+      "description": "Project Seva is our flagship initiative dedicated to providing food and clothing to underprivileged communities. Through regular distribution drives, we ensure that no one sleeps hungry and that basic clothing reaches those who need it most.",
+      "impact": "Thousands of meals distributed across multiple states every month, bringing warmth and nourishment to the most vulnerable.",
+      "activities": ["Food Distribution Drives", "Clothing Distribution", "Relief Operations", "Community Kitchen Support"]
+    },
+    {
+      "id": "bachpanshala",
+      "name": "Project Bachpanshala",
+      "emoji": "📚",
+      "color": "#F5A623",
+      "tagline": "Nurturing Young Minds, Building Bright Futures",
+      "description": "Project Bachpanshala ensures quality education for underprivileged children. We run informal learning centers, provide study materials, and connect children with formal schooling systems to break the cycle of poverty through education.",
+      "impact": "Hundreds of children enrolled in learning programs, with improved literacy rates and increased school attendance in target communities.",
+      "activities": ["Informal Learning Centers", "Study Material Distribution", "Scholarship Support", "Digital Literacy Programs"]
+    },
+    {
+      "id": "jeev",
+      "name": "Project Jeev",
+      "emoji": "🐾",
+      "color": "#7CB342",
+      "tagline": "Empowering Lives, Spreading Compassion",
+      "description": "Project Jeev focuses on animal welfare including rescue, protection, and feeding of stray and abandoned animals. We believe compassion extends to all living beings, and this project reflects our commitment to a more humane society.",
+      "impact": "Hundreds of animals rescued, treated, and rehabilitated. Regular feeding drives for stray animals conducted across urban and rural areas.",
+      "activities": ["Animal Rescue Operations", "Veterinary Support", "Stray Animal Feeding", "Adoption Drives"]
+    },
+    {
+      "id": "udaan",
+      "name": "Project Udaan",
+      "emoji": "🦋",
+      "color": "#9C27B0",
+      "tagline": "Soaring Towards a Brighter Future",
+      "description": "Project Udaan empowers women through skill development and financial independence. We provide vocational training, entrepreneurship guidance, and connect women with livelihood opportunities to help them become self-reliant.",
+      "impact": "Women empowered with marketable skills, self-help groups formed, and micro-enterprises launched in underserved communities.",
+      "activities": ["Vocational Training", "Entrepreneurship Workshops", "Self-Help Groups", "Financial Literacy"]
+    },
+    {
+      "id": "prakriti",
+      "name": "Project Prakriti",
+      "emoji": "🌱",
+      "color": "#2E7D32",
+      "tagline": "Plant for a Better Tomorrow",
+      "description": "Project Prakriti focuses on environmental conservation and sustainability. Through tree plantation drives, awareness campaigns, and community involvement, we work to combat climate change and build greener communities.",
+      "impact": "Thousands of saplings planted, environmental awareness campaigns conducted, and communities sensitized on sustainable practices.",
+      "activities": ["Tree Plantation Drives", "Environmental Awareness", "Waste Management", "Water Conservation Initiatives"]
+    },
+    {
+      "id": "vikas",
+      "name": "Project Vikas",
+      "emoji": "🚀",
+      "color": "#1565C0",
+      "tagline": "Building Pathways to Progress",
+      "description": "Project Vikas enhances employability through skill development programs. We bridge the gap between talent and opportunity by providing technical training, career counseling, and job placement support to youth.",
+      "impact": "Youth trained in various technical and soft skills, with improved employment outcomes and entrepreneurial ventures launched.",
+      "activities": ["Skill Development Workshops", "Career Counseling", "Job Placement Support", "Mentorship Programs"]
+    }
+  ],
+  "gallery": [
+    {
+      "src": "https://inamigosfoundation.org.in/public/storage/gallery/1743051485.jpg",
+      "alt": "InAmigos Foundation Activity",
+      "caption": "Community Outreach Drive"
+    },
+    {
+      "src": "https://inamigosfoundation.org.in/public/storage/gallery/1743051466.jpg",
+      "alt": "InAmigos Foundation Activity",
+      "caption": "Education Initiative"
+    },
+    {
+      "src": "https://inamigosfoundation.org.in/public/storage/gallery/1743051449.jpg",
+      "alt": "InAmigos Foundation Activity",
+      "caption": "Environmental Campaign"
+    },
+    {
+      "src": "https://inamigosfoundation.org.in/public/storage/gallery/1743051438.jpg",
+      "alt": "InAmigos Foundation Activity",
+      "caption": "Volunteer Network"
+    }
+  ],
+  "social": {
+    "facebook": "https://www.facebook.com/inamigos.inamigos",
+    "instagram": "https://www.instagram.com/inamigos/",
+    "linkedin": "https://www.linkedin.com/company/inamigos-foundation",
+    "twitter": "https://twitter.com",
+    "donate": "https://rzp.io/l/kWQ87HP",
+    "volunteer": "https://forms.gle/AB4c1hLaDDmtrKGU7"
+  },
+  "navLinks": [
+    { "label": "Home", "href": "#home" },
+    { "label": "About", "href": "#about" },
+    { "label": "Projects", "href": "#projects" },
+    { "label": "Impact", "href": "#impact" },
+    { "label": "Gallery", "href": "#gallery" },
+    { "label": "Join Us", "href": "#join" },
+    { "label": "Contact", "href": "#contact" }
+  ]
+}
